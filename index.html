@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POLARIZACIÓN: ERROR CRÍTICO</title>
+    <style>
+      :root {
+        --bg-color: #111111;
+        --text-color: #00ff41;
+        --accent-color: #ff3300;
+        --secondary-bg: #eaeaea;
+        --font-main: "Courier New", Courier, monospace;
+        --font-display: "Arial Black", Helvetica, sans-serif;
+        --border-thick: 4px solid var(--text-color);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        font-family: var(--font-main);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        line-height: 1.4;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        margin: 0;
+        letter-spacing: -1px;
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 8vw, 6rem);
+        line-height: 0.9;
+        background-color: var(--text-color);
+        color: var(--bg-color);
+        padding: 30px;
+        text-align: left;
+      }
+
+      h2 {
+        font-size: 2.5rem;
+        border-bottom: var(--border-thick);
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+      }
+
+      p {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+        max-width: 70ch;
+      }
+
+      strong {
+        background-color: var(--text-color);
+        color: var(--bg-color);
+        padding: 0 4px;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        border-left: var(--border-thick);
+        border-right: var(--border-thick);
+        background: var(--bg-color);
+      }
+
+      .section {
+        padding: 3rem 1.5rem;
+        border-bottom: var(--border-thick);
+      }
+
+      .marquee-bar {
+        background-color: var(--accent-color);
+        color: white;
+        padding: 10px;
+        font-family: var(--font-display);
+        white-space: nowrap;
+        overflow: hidden;
+        border-bottom: var(--border-thick);
+      }
+
+      .raw-box {
+        border: 2px solid var(--secondary-bg);
+        padding: 20px;
+        margin: 20px 0;
+      }
+
+      .contrast-box {
+        background-color: var(--secondary-bg);
+        color: var(--bg-color);
+        padding: 40px;
+        margin: 20px 0;
+      }
+
+      .split-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      @media (min-width: 768px) {
+        .split-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .bubble-visual {
+        border-radius: 50%;
+        border: 1px dashed var(--text-color);
+        height: 300px;
+        width: 300px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        animation: float 6s ease-in-out infinite;
+        position: relative;
+      }
+
+      .bubble-visual::after {
+        content: "FILTRO ACTIVADO";
+        position: absolute;
+        bottom: -20px;
+        background: var(--accent-color);
+        color: white;
+        padding: 5px;
+        font-size: 0.8rem;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translate(0, 0px);
+        }
+        50% {
+          transform: translate(0, 15px);
+        }
+        100% {
+          transform: translate(0, 0px);
+        }
+      }
+
+      .glitch-btn {
+        display: inline-block;
+        background: transparent;
+        color: var(--accent-color);
+        border: 4px solid var(--accent-color);
+        padding: 15px 30px;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 1.2rem;
+        transition: 0.2s;
+      }
+
+      .glitch-btn:hover {
+        background: var(--accent-color);
+        color: white;
+        box-shadow: 10px 10px 0 var(--secondary-bg);
+      }
+
+      .code-block {
+        font-family: "Courier New", monospace;
+        background: #222;
+        padding: 15px;
+        border-left: 5px solid var(--accent-color);
+        font-size: 0.9rem;
+        color: #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="marquee-bar">
+      <marquee scrollamount="15">
+        ⚠ ALERTA DE SISTEMA: EMPATÍA NO ENCONTRADA ⚠ CONFLICTO DESTRUCTIVO
+        INMINENTE ⚠ TU OPINIÓN ESTÁ SIENDO MANIPULADA ⚠
+      </marquee>
+    </div>
+
+    <div class="container">
+      <header class="section">
+        <p style="color: var(--accent-color); font-weight: bold">
+          [PROBLEMÁTICA CENTRAL]
+        </p>
+        <h1>POLARIZACIÓN:<br />EL DEBATE HA MUERTO</h1>
+
+        <div class="raw-box">
+          <p>
+            Hemos transformado el debate público en un escenario de
+            <strong>conflicto destructivo</strong>, hostilidad y
+            deshumanización.
+          </p>
+          <p>
+            La polarización provoca que una idea divida a las personas en
+            subgrupos irreconciliables. Ninguna persona perteneciente a uno de
+            los dos bandos tiene un punto medio.
+          </p>
+          <h3 style="text-align: center; margin-top: 20px">
+            0% MATIZ | 100% EXTREMOS
+          </h3>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2>LA MÁQUINA DE GUERRA</h2>
+
+        <div class="split-grid">
+          <div>
+            <p>
+              Las redes sociales son ámbitos de disputas constantes donde
+              prevalecen:
+            </p>
+            <ul style="list-style: square; padding-left: 20px">
+              <li>Discursos extremos.</li>
+              <li>Simplismo mayoritario.</li>
+              <li>Conflictos permanentes.</li>
+            </ul>
+            <p>
+              Este entorno fracturado mina la capacidad de la ciudadanía para el
+              diálogo constructivo y el reconocimiento del "otro".
+            </p>
+          </div>
+
+          <div class="code-block">
+            // LÓGICA DE X (TWITTER) & FACEBOOK:<br /><br />
+            IF (contenido == INDIGNACIÓN) {<br />
+            &nbsp;&nbsp;RECOMPENSA = "Viralidad";<br />
+            &nbsp;&nbsp;ALCANCE = "Máximo";<br />
+            } ELSE {<br />
+            &nbsp;&nbsp;STATUS = "Ignorado";<br />
+            }<br /><br />
+            > Los algoritmos incentivan la polarización. El odio genera
+            interacción.
+          </div>
+        </div>
+
+        <p
+          style="
+            margin-top: 20px;
+            border-top: 1px solid var(--text-color);
+            padding-top: 10px;
+          "
+        >
+          Cuando la comunicación se polariza, <strong>todos perdemos</strong>.
+          Se callan voces con opiniones distintas que pudieran beneficiar al
+          tema. Rechazar la perspectiva del otro es la muestra definitiva del
+          simplismo.
+        </p>
+      </section>
+
+      <section class="section" style="background-color: #000">
+        <h2 style="color: var(--secondary-bg)">AISLAMIENTO INTELECTUAL</h2>
+
+        <div class="split-grid" style="align-items: center">
+          <div class="bubble-visual">
+            <div>
+              <span style="font-size: 3rem">YOU</span><br />
+              <small>Solo lo que te gusta.<br />Solo lo que crees.</small>
+            </div>
+          </div>
+
+          <div style="color: var(--secondary-bg)">
+            <h3>LA BURBUJA DE FILTRO</h3>
+            <p>
+              Es el estado de aislamiento causado por la personalización
+              algorítmica.
+            </p>
+            <p>
+              Los resultados se adaptan a tu historial y creencias, limitando la
+              exposición a perspectivas diferentes.
+              <br /><br />
+              > Refuerza opiniones existentes.<br />
+              > Dificulta el contacto con la realidad.<br />
+              > Crea una realidad alternativa a medida.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contrast-box">
+        <h2 style="color: var(--bg-color); border-color: var(--bg-color)">
+          ERROR DE USUARIO
+        </h2>
+
+        <p style="font-size: 1.3rem; font-weight: bold">
+          ¿Crees que es culpa del algoritmo? Piénsalo otra vez.
+        </p>
+
+        <p>
+          El verdadero problema no es la tecnología.
+          <strong
+            >El verdadero problema es la falta de concientización del
+            individuo.</strong
+          >
+        </p>
+
+        <div
+          style="
+            border-left: 5px solid var(--accent-color);
+            padding-left: 20px;
+            margin-top: 20px;
+          "
+        >
+          <p>
+            La comunicación es el recurso fundamental para entendernos. Sin
+            embargo, alcanzar el entendimiento requiere comprender que el otro
+            puede ser diferente por sus modos de razonar.
+          </p>
+          <p>
+            Nuestra falta de empatía y nuestra incapacidad para comunicar
+            opiniones sin atacar es lo que agrava este problema cada día más.
+          </p>
+        </div>
+
+        <br />
+        <center>
+          <a href="#" class="glitch-btn">REINICIAR EMPATÍA</a>
+        </center>
+      </section>
+
+      <footer
+        style="
+          padding: 20px;
+          text-align: center;
+          font-size: 0.8rem;
+          color: #666;
+        "
+      >
+        NO ALIMENTES AL TROLL INTERNO <br />
+        2025 CONCIENCIA DIGITAL
+      </footer>
+    </div>
+  </body>
+</html>
